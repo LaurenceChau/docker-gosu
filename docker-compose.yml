@@ -1,0 +1,14 @@
+services:
+  gosu:
+    image: gosu-test:latest
+    environment:
+      - USERID=1200
+      - GROUPID=1200
+    command:
+      - bash
+      - -c 
+      - |
+        while true; do 
+          echo "hello world!"
+          sleep 1
+        done
